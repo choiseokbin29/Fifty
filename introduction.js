@@ -1,1 +1,1 @@
-(()=>{'use strict';document.getElementById('intro-first').onclick=()=>document.getElementById('chapters').children[0]?.click()})();
+(()=>{'use strict';const read=()=>document.getElementById('chapters').children[0]?.click();['intro-first','fifty-brand-read','fifty-cover-read'].forEach(id=>{const b=document.getElementById(id);if(b)b.onclick=read})})();

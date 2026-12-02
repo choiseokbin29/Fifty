@@ -1,0 +1,24 @@
+{
+  "name": "피프티 FIFTY · 온비 웹북",
+  "short_name": "FIFTY 온비",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0d191c",
+  "background_color": "#0d191c",
+  "icons": [
+    {
+      "src": "images/fifty-onbi-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/fifty-onbi-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

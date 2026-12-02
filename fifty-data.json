@@ -1,5 +1,37 @@
 [
   {
+    "episode": -1,
+    "name": "균열을 메우는 설계도: 공감의 문명이 태어나기까지",
+    "chapterTitle": "균열을 메우는 설계도: 공감의 문명이 태어나기까지",
+    "image": "images/fifty-prologue-minus1.webp",
+    "illustrationFile": "images/fifty-prologue-minus1.webp",
+    "scene": "안성 일죽의 연구동과 태양광 마을, 피프티와 온비로 여는 공감의 문명",
+    "cast": "피프티 · 온비 · 연구자",
+    "age": "문명의 탄생",
+    "source": "사용자 제공 제-1화 원고",
+    "status": "원고 기반 서막 삽화 · 피프티와 온비",
+    "era": "서막",
+    "placement": "회차 본문 앞 대표 삽화",
+    "ageBasis": "사용자 원문 기준",
+    "faceDesign": "기존 피프티·온비 디자인 계승"
+  },
+  {
+    "episode": 0,
+    "name": "날개의 조건: 피프티와 생명의 씨앗",
+    "chapterTitle": "날개의 조건: 피프티와 생명의 씨앗",
+    "image": "images/fifty-prologue-0.webp",
+    "illustrationFile": "images/fifty-prologue-0.webp",
+    "scene": "도현과 서아가 온비의 안내로 첫 개인용 피프티를 인수하는 보급 센터",
+    "cast": "도현 · 서아 · 온비 · 싸이비 · 마이선",
+    "age": "서막 · 도현과 서아 27세",
+    "source": "사용자 제공 제0화 원고",
+    "status": "원고 기반 서막 삽화 · 피프티와 온비",
+    "era": "서막",
+    "placement": "회차 본문 앞 대표 삽화",
+    "ageBasis": "사용자 원문 기준",
+    "faceDesign": "기존 피프티·온비 디자인 계승"
+  },
+  {
     "episode": 1,
     "name": "겨울이 오기 전",
     "cast": "마이선 · 성욱",
