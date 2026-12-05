@@ -37,9 +37,50 @@
     "appearance": "자연스러운 살결과 머리카락, 부드러운 눈빛, 절제된 매력",
     "relationship": "싸이비의 외로움을 달래며 곁을 지키는 존재",
     "placementAnchor": "싸이비는 눈을 감았다.",
-    "image": "images/onbi-original-meal.webp",
-    "imageAlt": "싸이비의 식탁에서 생선을 챙겨주는 온비",
-    "imageCaption": "일상의 식사와 온기를 나누는 온비"
+    "image": "images/onbi-user-homecoming.jpg",
+    "imageAlt": "현관에서 싸이비의 외투를 받아주는 로봇 모습의 온비",
+    "imageCaption": "외투를 받아주며 지친 하루를 함께 내려놓는 온비",
+    "scenes": [
+      {
+        "image": "images/onbi-user-homecoming.jpg",
+        "title": "귀가한 싸이비를 맞이하는 온비",
+        "caption": "외투를 받아주며 지친 하루를 함께 내려놓는 온비",
+        "imageAlt": "현관에서 싸이비의 외투를 받아주는 로봇 모습의 온비",
+        "crop": {
+          "x": 0,
+          "y": 134,
+          "w": 709,
+          "h": 1160,
+          "sourceW": 709
+        },
+        "name": "귀가한 싸이비를 맞이하는 온비",
+        "episode": 3,
+        "placementAnchor": "싸이비가 외투를 벗자"
+      },
+      {
+        "image": "images/onbi-user-night.jpg",
+        "title": "곁에서 온기를 나누는 온비",
+        "caption": "싸이비의 곁에 머무는 가정용 온비",
+        "imageAlt": "따뜻한 침실에서 싸이비의 곁을 지키는 온비",
+        "crop": {
+          "x": 50,
+          "y": 180,
+          "w": 609,
+          "h": 695,
+          "sourceW": 709
+        },
+        "name": "곁에서 온기를 나누는 온비",
+        "episode": 3,
+        "placementAnchor": "조금만 더 이렇게 있자."
+      }
+    ],
+    "crop": {
+      "x": 0,
+      "y": 134,
+      "w": 709,
+      "h": 1160,
+      "sourceW": 709
+    }
   },
   {
     "episode": 4,
