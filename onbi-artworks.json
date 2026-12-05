@@ -1,0 +1,22 @@
+[
+  {
+    "image": "images/onbi-original-meal.webp",
+    "title": "온비와 함께한 따뜻한 하루",
+    "caption": "식사와 일상을 함께하는 온비"
+  },
+  {
+    "image": "images/onbi-original-onsen.webp",
+    "title": "온비와 함께한 고요한 온천",
+    "caption": "곁에서 온기를 나누는 온비"
+  },
+  {
+    "image": "images/onbi-original-human.webp",
+    "title": "온비 · 사람 모습",
+    "caption": "따뜻한 눈빛과 홀로그램 안내"
+  },
+  {
+    "image": "images/onbi-original-robot.webp",
+    "title": "온비 · 로봇 모습",
+    "caption": "현장과 생활을 돕는 로봇 온비"
+  }
+]
