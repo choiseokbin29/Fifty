@@ -1,0 +1,70 @@
+{
+  "title": "마이선과 싸이비의 사랑이야기",
+  "credit": "작사·작곡 최석빈",
+  "tracks": [
+    {
+      "id": "maja",
+      "title": "맞아",
+      "src": "music/audio/maja.mp3",
+      "type": "audio/mpeg",
+      "duration": 234,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "jagiya",
+      "title": "자기야",
+      "src": "music/audio/jagiya.m4a",
+      "type": "audio/mp4",
+      "duration": 182,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "your-regards",
+      "title": "너의 안부",
+      "src": "music/audio/your-regards.mp3",
+      "type": "audio/mpeg",
+      "duration": 200,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "sorry-so-late",
+      "title": "너무 늦어서 미안해",
+      "src": "music/audio/sorry-so-late.mp3",
+      "type": "audio/mpeg",
+      "duration": 263,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "i-loved-first",
+      "title": "내가 먼저 사랑했는데",
+      "src": "music/audio/i-loved-first.mp3",
+      "type": "audio/mpeg",
+      "duration": 223,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "come-with-me",
+      "title": "나하고 같이 가자",
+      "src": "music/audio/come-with-me.mp3",
+      "type": "audio/mpeg",
+      "duration": 239,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "dingdong",
+      "title": "Dingdong Nae Maeume",
+      "src": "music/audio/dingdong.mp3",
+      "type": "audio/mpeg",
+      "duration": 208,
+      "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "north-facing",
+      "title": "나는북향이야",
+      "src": "music/audio/north-facing.mp3",
+      "type": "audio/mpeg",
+      "duration": 177,
+      "credit": "작사·작곡 최석빈"
+    }
+  ]
+}
