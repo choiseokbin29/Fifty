@@ -3,7 +3,7 @@
 const el=id=>document.getElementById(id);
 let records=[],scenes=[],chapters=[],selected=null;
 const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
-const ready=Promise.all([json('identity-data.json'),json('fifty-data.json?v=brand28-v1'),json('episode-identities.json')]).then(([a,b,c])=>{records=a;scenes=b;chapters=c});
+const ready=Promise.all([json('identity-data.json'),json('fifty-data.json?v=persimmon-final-20261205'),json('episode-identities.json')]).then(([a,b,c])=>{records=a;scenes=b;chapters=c});
 function readEpisode(ep){el('chapters').querySelector(`[data-episode="${ep}"]`)?.click()}
 function currentEpisode(){return Number(el('chapters').querySelector('[aria-current]')?.dataset.episode||0)}
 function sceneFigure(ep){const s=scenes.find(x=>x.episode===ep);if(!s)return null;const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption'),strong=document.createElement('strong');img.src=s.image;img.alt=s.scene;strong.textContent=`제${ep}화 · ${s.chapterTitle}`;cap.append(strong,document.createTextNode(s.scene));f.append(img,cap);return f}

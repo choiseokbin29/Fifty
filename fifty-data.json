@@ -433,18 +433,18 @@
   },
   {
     "episode": 26,
-    "name": "피프티의 하늘 아래, 영원한 봄",
-    "cast": "다음 세대의 가족들",
-    "age": "의자이 96세 · 싸이비 94세 · 마이선 92세",
-    "scene": "피프티가 나는 봄 하늘 아래 다음 세대가 걷는 돌다리",
-    "source": "사용자 제공 제26회 원고의 대표 사건",
-    "status": "원고 기반 장면 삽화 · 은회색 4인승 피프티",
+    "name": "그때 심은 감나무 / 안 와서 다행이었다",
+    "cast": "싸이비 · 온비 / 기억 속 마이선과 의자이",
+    "age": "본문 상담 시점: 싸이비 95세 · 삽화는 여든 무렵의 회상",
+    "scene": "감나무를 베지 않는 선택과 구름 위에서 바라본 두 사람의 웃음",
+    "source": "사용자 승인 감나무·구름 낚시 개정 결말",
+    "status": "돌다리 회상용 기존 삽화 · 개정 결말의 직접 묘사는 아님",
     "era": "아흔의 봄",
-    "image": "images/fifty-scene-26.webp",
-    "chapterTitle": "피프티의 하늘 아래, 영원한 봄",
+    "image": "images/fifty-scene-21.webp",
+    "chapterTitle": "그때 심은 감나무 / 안 와서 다행이었다",
     "placement": "회차 본문 앞 대표 삽화",
-    "ageBasis": "사용자 제공 제26화 본문",
+    "ageBasis": "개정본 제26화와 기존 제21화 회상 구분",
     "faceDesign": "회차별 장면 연출",
-    "illustrationFile": "images/fifty-scene-26.webp"
+    "illustrationFile": "images/fifty-scene-21.webp"
   }
 ]

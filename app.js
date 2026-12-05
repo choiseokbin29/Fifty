@@ -10,7 +10,7 @@ $('title').textContent=manuscript?.title||titles[i];$('body').replaceChildren();
 $('body').dataset.episode=String(ep);$('body').dataset.contentType=manuscript?'full':'unavailable';
 const content=manuscript?.text||'본문을 불러오지 못했습니다. 새로고침해 주세요.';
 content.split('\n').forEach(line=>{const t=line.trim();if(!t)return;if(t==='***'){const hr=document.createElement('hr');hr.className='novel-scene-break';hr.setAttribute('aria-label','장면 전환');$('body').append(hr);return}const p=document.createElement('p');p.className='novel-paragraph';if(t==='[과거 회상]'||t==='[현재]')p.classList.add('novel-time-label');p.textContent=t;$('body').append(p)});
-if(ep===26){const end=document.createElement('p');end.className='novel-end';end.textContent='《피프티 FIFTY》 · 끝';$('body').append(end)}
+if(ep===26&&!content.trim().endsWith('《피프티》 끝.')){const end=document.createElement('p');end.className='novel-end';end.textContent='《피프티 FIFTY》 · 끝';$('body').append(end)}
 [...$('chapters').children].forEach((b,n)=>{b.classList.toggle('active',n===i);if(n===i)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
 $('prev').disabled=i===0;$('next').disabled=ep===26;$('next').textContent=ep===26?'최종화':'다음 화';$('progress').style.width=((i+1)/titles.length*100)+'%';$('sidebar').classList.remove('open');persist();if(scroll)$('number').scrollIntoView({behavior:'smooth',block:'start'});
 }
