@@ -65,6 +65,138 @@
       "type": "audio/mpeg",
       "duration": 177,
       "credit": "작사·작곡 최석빈"
+    },
+    {
+      "id": "first-time",
+      "title": "처음으로",
+      "src": "music/audio/first-time.mp3",
+      "type": "audio/mpeg",
+      "duration": 199.992,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "설렘·시작"
+      ]
+    },
+    {
+      "id": "writing-alone",
+      "title": "혼자를쓰다",
+      "src": "music/audio/writing-alone.mp3",
+      "type": "audio/mpeg",
+      "duration": 204.984,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "독백·고독"
+      ]
+    },
+    {
+      "id": "you-38",
+      "title": "넌38",
+      "src": "music/audio/you-38.mp3",
+      "type": "audio/mpeg",
+      "duration": 214.2,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "회상·인물"
+      ]
+    },
+    {
+      "id": "inner-self",
+      "title": "내안에나여",
+      "src": "music/audio/inner-self.mp3",
+      "type": "audio/mpeg",
+      "duration": 161.4,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "내면·성찰"
+      ]
+    },
+    {
+      "id": "why-left",
+      "title": "왜떠났나요",
+      "src": "music/audio/why-left.mp3",
+      "type": "audio/mpeg",
+      "duration": 216.4,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "이별·그리움"
+      ]
+    },
+    {
+      "id": "two-bits",
+      "title": "two bits",
+      "src": "music/audio/two-bits.mp3",
+      "type": "audio/mpeg",
+      "duration": 208.704,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "전환·이동"
+      ]
+    },
+    {
+      "id": "dont-look-back",
+      "title": "뒤돌아보지말자",
+      "src": "music/audio/dont-look-back.mp3",
+      "type": "audio/mpeg",
+      "duration": 123.48,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "결심·전진"
+      ]
+    },
+    {
+      "id": "parting-start",
+      "title": "내이별에시작",
+      "src": "music/audio/parting-start.mp3",
+      "type": "audio/mpeg",
+      "duration": 239.952,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "이별·긴장"
+      ]
+    },
+    {
+      "id": "love-back-then",
+      "title": "그때그사랑(순식이바보)",
+      "src": "music/audio/love-back-then.mp3",
+      "type": "audio/mpeg",
+      "duration": 195.056292,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "추억·사랑"
+      ]
+    },
+    {
+      "id": "youngwan-seoul",
+      "title": "영완이의서울",
+      "src": "music/audio/youngwan-seoul.mp3",
+      "type": "audio/mpeg",
+      "duration": 288.2,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "도시·여정"
+      ]
+    },
+    {
+      "id": "passing-years",
+      "title": "세월",
+      "src": "music/audio/passing-years.mp3",
+      "type": "audio/mpeg",
+      "duration": 300.672,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "세월·회상"
+      ]
+    },
+    {
+      "id": "water-tonic",
+      "title": "맹물한잔보약일세",
+      "src": "music/audio/water-tonic.mp3",
+      "type": "audio/mpeg",
+      "duration": 237.322109,
+      "credit": "작사·작곡 최석빈",
+      "tags": [
+        "일상·돌봄"
+      ]
     }
   ]
 }
