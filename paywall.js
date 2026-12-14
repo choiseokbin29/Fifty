@@ -56,9 +56,9 @@
     card.className = 'paywall-card';
     card.dataset.episode = String(ep);
     card.innerHTML = `
-      <p class="paywall-badge">🔒 전편 열람 패스</p>
+      <p class="paywall-badge">전편 열람 패스</p>
       <h3>🔒 제4회부터는 전편 열람 패스가 필요합니다</h3>
-      <p class="paywall-lead">서막과 제1~3회는 무료로 읽으실 수 있습니다.<br>《피프티 FIFTY》 전편 열람 패스로 제${ep}회부터 제28회 최종화까지 이어서 읽으세요.</p>
+      <p class="paywall-lead">서막과 제1~3회는 무료로 읽으실 수 있습니다.<br>《피프티 FIFTY》 전편 열람 패스로 제4회부터 제28회 최종화까지 이어서 읽으세요.</p>
       <p class="paywall-price"><strong>5,900원</strong><span>1회 결제 · 서막부터 제28회까지</span></p>
       <div class="paywall-actions">
         <button type="button" class="paywall-primary" data-pass-open>패스 코드 입력</button>
