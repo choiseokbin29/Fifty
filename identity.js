@@ -3,7 +3,7 @@
 const el=id=>document.getElementById(id);
 let records=[],scenes=[],chapters=[],selected=null;
 const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
-const ready=Promise.all([json('identity-data.json'),json('fifty-data.json?v=persimmon-final-20261205'),json('episode-identities.json')]).then(([a,b,c])=>{records=a;scenes=b;chapters=c});
+const ready=Promise.all([json('identity-data.json'),json('fifty-data.json?v=revision28-v3'),json('episode-identities.json')]).then(([a,b,c])=>{records=a;scenes=b;chapters=c});
 function readEpisode(ep){el('chapters').querySelector(`[data-episode="${ep}"]`)?.click()}
 function currentEpisode(){return Number(el('chapters').querySelector('[aria-current]')?.dataset.episode||0)}
 function sceneFigure(ep){const s=scenes.find(x=>x.episode===ep);if(!s)return null;const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption'),strong=document.createElement('strong');img.src=s.image;img.alt=s.scene;strong.textContent=`제${ep}화 · ${s.chapterTitle}`;cap.append(strong,document.createTextNode(s.scene));f.append(img,cap);return f}
@@ -22,6 +22,7 @@ async function open(id,ep=null){
 }
 function themeButton(id,ep,primary=false){const d=records.find(x=>x.id===id),b=document.createElement('button');b.type='button';b.className='chapter-identity-tag'+(primary?' primary':'');b.textContent=(primary?'중심 주제 · ':'')+d.title;b.onclick=()=>open(id,ep);return b}
 function renderChapter(){
+ if(el('body').dataset.contentType==='preview'){el('chapter-identities')?.remove();return;}
  const ep=currentEpisode(),d=chapters.find(x=>x.episode===ep);if(!d){el('chapter-identities')?.remove();return;}
  let section=el('chapter-identities');if(!section){section=document.createElement('section');section.id='chapter-identities';section.setAttribute('aria-labelledby','chapter-identity-heading');el('body').after(section)}
  section.replaceChildren();section.dataset.episode=ep;

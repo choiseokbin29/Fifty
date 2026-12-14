@@ -21,9 +21,9 @@
   },
   {
     "image": "images/onbi-user-homecoming.jpg",
-    "title": "귀가한 싸이비를 맞이하는 온비",
+    "title": "귀가한 싸이빈를 맞이하는 온비",
     "caption": "외투를 받아주며 지친 하루를 함께 내려놓는 온비",
-    "imageAlt": "현관에서 싸이비의 외투를 받아주는 로봇 모습의 온비",
+    "imageAlt": "현관에서 싸이빈의 외투를 받아주는 로봇 모습의 온비",
     "crop": {
       "x": 0,
       "y": 134,
@@ -35,8 +35,8 @@
   {
     "image": "images/onbi-user-night.jpg",
     "title": "곁에서 온기를 나누는 온비",
-    "caption": "싸이비의 곁에 머무는 가정용 온비",
-    "imageAlt": "따뜻한 침실에서 싸이비의 곁을 지키는 온비",
+    "caption": "싸이빈의 곁에 머무는 가정용 온비",
+    "imageAlt": "따뜻한 침실에서 싸이빈의 곁을 지키는 온비",
     "crop": {
       "x": 50,
       "y": 180,
