@@ -81,7 +81,7 @@
   "scenes": [
    {
     "image": "images/onbi-user-homecoming.jpg",
-    "title": "귀가한 싸이빈를 맞이하는 온비",
+    "title": "귀가한 싸이빈을 맞이하는 온비",
     "caption": "외투를 받아주며 지친 하루를 함께 내려놓는 온비",
     "imageAlt": "현관에서 싸이빈의 외투를 받아주는 로봇 모습의 온비",
     "crop": {
@@ -91,9 +91,9 @@
      "h": 1160,
      "sourceW": 709
     },
-    "name": "귀가한 싸이빈를 맞이하는 온비",
+    "name": "귀가한 싸이빈을 맞이하는 온비",
     "episode": 3,
-    "placementAnchor": "싸이빈가 외투를 벗자"
+    "placementAnchor": "싸이빈이 외투를 벗자"
    },
    {
     "image": "images/onbi-user-night.jpg",
@@ -213,7 +213,7 @@
   "relationship": "싸이빈의 외로움을 달래며 곁을 지키는 존재",
   "placementAnchor": "수건 너머로 닿는 온비의 손가락",
   "image": "images/onbi-original-onsen.webp",
-  "imageAlt": "따뜻한 온천에서 싸이빈와 손을 맞잡고 있는 온비",
+  "imageAlt": "따뜻한 온천에서 싸이빈과 손을 맞잡고 있는 온비",
   "imageCaption": "따뜻한 곁을 나누는 온비 · 기존 온천 삽화"
  },
  {
@@ -388,7 +388,7 @@
   "name": "감을 함께 따는 온비",
   "color": "은색",
   "pose": "도구를 내려놓고 감나무의 높은 가지를 받친다",
-  "placement": "싸이빈가 나무를 베지 않겠다고 말한 뒤",
+  "placement": "싸이빈이 나무를 베지 않겠다고 말한 뒤",
   "appearance": "자연스러운 살결과 머리카락, 부드러운 눈빛, 절제된 매력",
   "relationship": "싸이빈의 외로움을 달래며 곁을 지키는 존재",
   "placementAnchor": "온비가 가지를 받쳤다.",
