@@ -6,6 +6,8 @@
   const CODES = ['FIFTY2026'];   // 체험·작가 확인용 코드
   const $ = id => document.getElementById(id);
   const api = { FREE_UNTIL, onChange: null };
+  // 서점(교보·리디·예스24) 링크가 생기면 index.html 의 window.FIFTY_STORE_URL 만 채우면 됩니다.
+  const storeUrl = () => (typeof window.FIFTY_STORE_URL === 'string' ? window.FIFTY_STORE_URL.trim() : '');
 
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; } };
   const write = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
@@ -66,8 +68,14 @@
       </div>
       <p class="paywall-fine">열람 패스는 이 브라우저에 저장되어 다음 방문에도 이어집니다. 전자책·종이책 출간은 준비 중입니다.</p>`;
     card.querySelector('[data-pass-open]').onclick = () => api.open();
-    card.querySelector('[data-pass-store]').onclick = () => api.storeNotice();
+    card.querySelector('[data-pass-store]').onclick = () => api.store();
     return card;
+  };
+
+  api.store = () => {
+    const url = storeUrl();
+    if (url) { window.open(url, '_blank', 'noopener'); return; }
+    api.storeNotice();
   };
 
   api.storeNotice = () => {
@@ -106,7 +114,7 @@
       input.addEventListener('input', () => { const m = $('pass-message'); if (m) { m.textContent = ''; m.className = ''; } });
     }
     const store = $('pass-store');
-    if (store) store.onclick = () => api.storeNotice();
+    if (store) store.onclick = () => api.store();
     const reset = $('pass-reset');
     if (reset) reset.onclick = () => { api.reset(); const m = $('pass-message'); if (m) { m.className = 'is-note'; m.textContent = '이 브라우저의 패스를 해제했습니다. 잠금 화면을 다시 확인하실 수 있습니다.'; } };
 
