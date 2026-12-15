@@ -1,6 +1,6 @@
 {
   "title": "마이선과 싸이비의 사랑이야기",
-  "credit": "작사·작곡 최석빈",
+  "credit": "작사·작곡 찰싸이빈",
   "tracks": [
     {
       "id": "maja",
@@ -8,7 +8,7 @@
       "src": "music/audio/maja.mp3",
       "type": "audio/mpeg",
       "duration": 234,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "jagiya",
@@ -16,7 +16,7 @@
       "src": "music/audio/jagiya.m4a",
       "type": "audio/mp4",
       "duration": 182,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "your-regards",
@@ -24,7 +24,7 @@
       "src": "music/audio/your-regards.mp3",
       "type": "audio/mpeg",
       "duration": 200,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "sorry-so-late",
@@ -32,7 +32,7 @@
       "src": "music/audio/sorry-so-late.mp3",
       "type": "audio/mpeg",
       "duration": 263,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "i-loved-first",
@@ -40,7 +40,7 @@
       "src": "music/audio/i-loved-first.mp3",
       "type": "audio/mpeg",
       "duration": 223,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "come-with-me",
@@ -48,7 +48,7 @@
       "src": "music/audio/come-with-me.mp3",
       "type": "audio/mpeg",
       "duration": 239,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "dingdong",
@@ -56,7 +56,7 @@
       "src": "music/audio/dingdong.mp3",
       "type": "audio/mpeg",
       "duration": 208,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "north-facing",
@@ -64,7 +64,7 @@
       "src": "music/audio/north-facing.mp3",
       "type": "audio/mpeg",
       "duration": 177,
-      "credit": "작사·작곡 최석빈"
+      "credit": "작사·작곡 찰싸이빈"
     },
     {
       "id": "first-time",
@@ -72,7 +72,7 @@
       "src": "music/audio/first-time.mp3",
       "type": "audio/mpeg",
       "duration": 199.992,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "설렘·시작"
       ]
@@ -83,7 +83,7 @@
       "src": "music/audio/writing-alone.mp3",
       "type": "audio/mpeg",
       "duration": 204.984,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "독백·고독"
       ]
@@ -94,7 +94,7 @@
       "src": "music/audio/you-38.mp3",
       "type": "audio/mpeg",
       "duration": 214.2,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "회상·인물"
       ]
@@ -105,7 +105,7 @@
       "src": "music/audio/inner-self.mp3",
       "type": "audio/mpeg",
       "duration": 161.4,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "내면·성찰"
       ]
@@ -116,7 +116,7 @@
       "src": "music/audio/why-left.mp3",
       "type": "audio/mpeg",
       "duration": 216.4,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "이별·그리움"
       ]
@@ -127,7 +127,7 @@
       "src": "music/audio/two-bits.mp3",
       "type": "audio/mpeg",
       "duration": 208.704,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "전환·이동"
       ]
@@ -138,7 +138,7 @@
       "src": "music/audio/dont-look-back.mp3",
       "type": "audio/mpeg",
       "duration": 123.48,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "결심·전진"
       ]
@@ -149,7 +149,7 @@
       "src": "music/audio/parting-start.mp3",
       "type": "audio/mpeg",
       "duration": 239.952,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "이별·긴장"
       ]
@@ -160,7 +160,7 @@
       "src": "music/audio/love-back-then.mp3",
       "type": "audio/mpeg",
       "duration": 195.056292,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "추억·사랑"
       ]
@@ -171,7 +171,7 @@
       "src": "music/audio/youngwan-seoul.mp3",
       "type": "audio/mpeg",
       "duration": 288.2,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "도시·여정"
       ]
@@ -182,7 +182,7 @@
       "src": "music/audio/passing-years.mp3",
       "type": "audio/mpeg",
       "duration": 300.672,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "세월·회상"
       ]
@@ -193,7 +193,7 @@
       "src": "music/audio/water-tonic.mp3",
       "type": "audio/mpeg",
       "duration": 237.322109,
-      "credit": "작사·작곡 최석빈",
+      "credit": "작사·작곡 찰싸이빈",
       "tags": [
         "일상·돌봄"
       ]
