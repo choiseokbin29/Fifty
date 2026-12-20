@@ -1,0 +1,21 @@
+/* 《피프티 FIFTY》 3분 프롤로그 영상 섹션 */
+.fifty-video{padding:50px 4vw 42px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at top,#d7b67d10,transparent 62%)}
+.fifty-video-inner{max-width:1040px;margin:0 auto}
+.fifty-video-head{max-width:760px;margin:0 auto 26px;text-align:center}
+.fifty-video-head .eyebrow{font-size:13px;letter-spacing:.24em;color:var(--accent)}
+.fifty-video-head h2{font-family:serif;font-weight:400;font-size:clamp(26px,3vw,38px);line-height:1.4;margin:12px 0 10px}
+.fifty-video-head p{color:var(--muted);font-size:16px;line-height:1.9;margin:0;word-break:keep-all}
+.fifty-video-frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid #d7b67d55;background:#000;box-shadow:0 24px 60px #0007}
+.fifty-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.fifty-video-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:10px;margin:22px 0 0}
+.fifty-video-links a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:14.5px;line-height:1.4;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.fifty-video-links a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.fifty-video-links a.fifty-video-cta{background:var(--accent);border-color:var(--accent);color:#172225;font-weight:700}
+.fifty-video-links a.fifty-video-cta:hover{filter:brightness(1.06)}
+.fifty-video-play{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:10px;line-height:1;background:#ffffff1a;color:var(--accent);flex:none}
+.fifty-video-cta .fifty-video-play{background:#1722251f;color:#172225}
+.fifty-video-out{font-size:12.5px;opacity:.7;flex:none}
+.fifty-video-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.fifty-video-tags li{font-size:13px;line-height:1.5;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--panel)}
+@media(max-width:800px){.fifty-video{padding:38px 24px 34px}.fifty-video-head{margin-bottom:20px}.fifty-video-head p{font-size:15px}.fifty-video-frame{border-radius:12px}.fifty-video-links{gap:8px;margin-top:18px}.fifty-video-links a{padding:10px 15px;font-size:14px}.fifty-video-links a.fifty-video-cta{flex:1 1 100%}}
+@media(max-width:420px){.fifty-video-tags li{font-size:12.5px;padding:5px 10px}}

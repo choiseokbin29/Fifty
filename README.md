@@ -23,4 +23,14 @@
 - 패스 코드를 입력하면 이 브라우저(localStorage)에 열람 상태가 저장됩니다.
 - 패스 판매(결제 연동)와 전자책·종이책 서점 링크는 준비 중입니다.
 
+## 대표 영상
+
+메인 화면의 `#fifty-video` 섹션(스타일 `video.css`)에서 유튜브 영상을 연결합니다.
+
+- 3분 프롤로그 · 최신 편집본(임베드): https://youtu.be/Lk1qZ_9_Img
+- 오프닝 · 한강의 아침: https://youtu.be/H3TSalvJS9o
+- 황새의 구조 · 8초: https://youtu.be/UWJ-ze4TjNk
+- 유튜브 채널: https://www.youtube.com/@fifty-char
+- 틱톡: https://www.tiktok.com/@charlssaibin
+
 읽던 회차와 화면 설정은 브라우저에 저장됩니다. 작품 속 과학·생명·제도에 관한 내용은 소설의 가상 설정입니다.
