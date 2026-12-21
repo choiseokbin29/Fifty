@@ -12,6 +12,8 @@
 .fifty-video-links a:hover{border-color:var(--accent);transform:translateY(-1px)}
 .fifty-video-links a.fifty-video-cta{background:var(--accent);border-color:var(--accent);color:#172225;font-weight:700}
 .fifty-video-links a.fifty-video-cta:hover{filter:brightness(1.06)}
+.fifty-video-links a.fifty-video-feature{min-height:52px;padding:13px 26px;font-size:16px}
+.fifty-video-feature .fifty-video-play{width:24px;height:24px;font-size:11px}
 .fifty-video-play{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:10px;line-height:1;background:#ffffff1a;color:var(--accent);flex:none}
 .fifty-video-cta .fifty-video-play{background:#1722251f;color:#172225}
 .fifty-video-out{font-size:12.5px;opacity:.7;flex:none}

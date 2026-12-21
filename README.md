@@ -27,9 +27,12 @@
 
 메인 화면의 `#fifty-video` 섹션(스타일 `video.css`)에서 유튜브 영상을 연결합니다.
 
+- 제1회 본편 〈추락〉: https://youtu.be/gUuVtPTd6qM
 - 3분 프롤로그 · 최신 편집본(임베드): https://youtu.be/Lk1qZ_9_Img
-- 오프닝 · 한강의 아침: https://youtu.be/H3TSalvJS9o
+- 오프닝 · 한강의 아침: https://youtu.be/CnHvdQ5eclw
+- 제1회 31초 예고 (Shorts): https://youtube.com/shorts/dTchTyYOWyY
 - 황새의 구조 · 8초: https://youtu.be/UWJ-ze4TjNk
+- 몰아보기 재생목록: https://www.youtube.com/playlist?list=PLCfyub8s2yRc
 - 유튜브 채널: https://www.youtube.com/@fifty-char
 - 틱톡: https://www.tiktok.com/@charlssaibin
 
