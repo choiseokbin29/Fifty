@@ -62,11 +62,13 @@
       <h3>🔒 제4회부터는 전편 열람 패스가 필요합니다</h3>
       <p class="paywall-lead">서막과 제1~3회는 무료로 읽으실 수 있습니다.<br>《피프티 FIFTY》 전편 열람 패스로 제4회부터 제28회 최종화까지 이어서 읽으세요.</p>
       <p class="paywall-price"><strong>5,900원</strong><span>1회 결제 · 서막부터 제28회까지</span></p>
+      <p class="paywall-pending">결제 준비 중 · PG 심사 후 카드/간편결제 오픈 예정</p>
       <div class="paywall-actions">
         <button type="button" class="paywall-primary" data-pass-open>패스 코드 입력</button>
         <button type="button" data-pass-store>서점에서 소장하기</button>
       </div>
-      <p class="paywall-fine">열람 패스는 이 브라우저에 저장되어 다음 방문에도 이어집니다. 전자책·종이책 출간은 준비 중입니다.</p>`;
+      <p class="paywall-fine">열람 패스는 이 브라우저에 저장되어 다음 방문에도 이어집니다. 전자책·종이책 출간은 준비 중입니다.</p>
+      <p class="paywall-legal"><a href="refund.html" target="_blank" rel="noopener">환불·청약철회 정책</a> · <a href="terms.html" target="_blank" rel="noopener">이용약관</a> · <a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침</a></p>`;
     card.querySelector('[data-pass-open]').onclick = () => api.open();
     card.querySelector('[data-pass-store]').onclick = () => api.store();
     return card;
