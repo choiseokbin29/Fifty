@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d191c">
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://fifty-liard.vercel.app/hybrid/">
+<meta property="og:url" content="https://fifty-liard.vercel.app/hybrid/">
 <meta name="author" content="찰싸이빈">
-<title>〈엄마, 나 보여?〉 | 피프티 01회 — 피프티 FIFTY 미니 웹툰형 시범</title>
-<meta name="description" content="《피프티 FIFTY》 1회 〈추락〉을 미니 웹툰처럼 다시 읽는 무료 맛보기 시범판. 엄마의 목소리, 절벽에 걸린 손, 그리고 '네가 잡아 줬잖아. 거기까지.'">
+<title>〈엄마, 나 보여?〉 | 피프티 01회 — 피프티 FIFTY 미니 웹툰</title>
+<meta name="description" content="《피프티 FIFTY》 1회 〈추락〉을 미니 웹툰처럼 다시 읽는 무료 공개판. 엄마의 목소리, 절벽에 걸린 손, 그리고 '네가 잡아 줬잖아. 거기까지.'">
 <meta property="og:title" content="〈엄마, 나 보여?〉 | 피프티 01회">
-<meta property="og:description" content="《피프티 FIFTY》 1회 〈추락〉 미니 웹툰형 시범 — 무료 맛보기">
+<meta property="og:description" content="《피프티 FIFTY》 1회 〈추락〉 미니 웹툰형 — 무료 공개">
 <meta property="og:type" content="article">
 <style>
   :root{
@@ -115,19 +116,34 @@
   .legal-footer p{margin:0}
   .legal-footer .credit{margin:0 0 4px;font-size:13px;font-weight:700;color:#cbd7d2;letter-spacing:.02em}
   .legal-footer .copy{margin-top:10px;color:#687b76}
+
+  /* ── EPISODE SWITCH BAR ── */
+  .epbar{display:flex;gap:6px;padding:10px 12px;background:#081214;border-bottom:1px solid var(--line)}
+  .epbar .ep{flex:1;display:flex;align-items:center;justify-content:center;min-height:38px;border:1px solid var(--line);border-radius:10px;background:rgba(18,36,40,.55);font-size:13px;font-weight:800;letter-spacing:.02em;color:#c8d5cf;text-decoration:none}
+  .epbar .ep.is-current{background:var(--accent);border-color:var(--accent);color:#17211f}
+  .epbar .ep.ep-book{color:var(--accent-soft)}
+  .epbar-bottom{margin:22px 0 0;border:1px solid var(--line);border-radius:14px;background:rgba(8,18,20,.55)}
 </style>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <div class="page">
 
+  <!-- 회차 전환 바 (상단) -->
+  <nav class="epbar epbar-top" aria-label="피프티 회차 전환">
+    <a class="ep is-current" href="./" aria-current="page">01회</a>
+    <a class="ep" href="ep02/">02회</a>
+    <a class="ep" href="ep03/">03회</a>
+    <a class="ep ep-book" href="../">전체 웹북</a>
+  </nav>
+
   <!-- 1. 상단 히어로 배너 -->
   <header class="hero" aria-label="피프티 01회 〈엄마, 나 보여?〉 표지">
     <img class="hero-bg" src="panels/panel_02.jpg" alt="">
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-inner">
-      <div class="hero-kicker"><span class="brand">피프티 FIFTY</span><span>미니 웹툰형 시범</span></div>
-      <p class="badge">무료 맛보기 · 미니 웹툰형 시범</p>
+      <div class="hero-kicker"><span class="brand">피프티 FIFTY</span><span>미니 웹툰형</span></div>
+      <p class="badge">무료 공개 · 미니 웹툰형</p>
       <h1>
         <span class="t-title">〈엄마, 나 보여?〉</span>
         <span class="t-sub"><span class="bar" aria-hidden="true">|</span> 피프티 01회</span>
@@ -138,7 +154,7 @@
   </header>
 
   <main>
-    <section class="intro" aria-label="시범판 안내">
+    <section class="intro" aria-label="미니 웹툰 안내">
       <p class="eyebrow">MINI WEBTOON · 6 CUTS</p>
       <p class="intro-lead">영상 1회 〈추락〉의 핵심 장면 6컷을, 큰 글씨 말풍선으로 다시 읽습니다.</p>
     </section>
@@ -287,7 +303,7 @@
       </blockquote>
       <p class="end-by">1회 〈추락〉 5분 10초 · 싸이빈</p>
 
-      <a class="btn primary" href="https://fifty-liard.vercel.app" target="_blank" rel="noopener noreferrer">2회 계속 읽기 (무료)</a>
+      <a class="btn primary" href="ep02/">2회 계속 읽기 (무료)</a>
       <a class="btn ghost" href="https://youtu.be/JMMpFMEf6qo" target="_blank" rel="noopener noreferrer">▶ 유튜브 1회 본편 다시 보기</a>
 
       <div class="pass-card" role="group" aria-label="4~28회 전체 열람 패스 5,900원 안내">
@@ -301,6 +317,14 @@
         </ul>
         <a class="text-link" href="https://fifty-liard.vercel.app" target="_blank" rel="noopener noreferrer">기존 웹북에서 열람 안내 보기 ↗</a>
       </div>
+
+      <!-- 회차 전환 바 (하단) -->
+      <nav class="epbar epbar-bottom" aria-label="피프티 회차 전환 (하단)">
+        <a class="ep is-current" href="./" aria-current="page">01회</a>
+        <a class="ep" href="ep02/">02회</a>
+        <a class="ep" href="ep03/">03회</a>
+        <a class="ep ep-book" href="../">전체 웹북</a>
+      </nav>
     </section>
   </main>
 
@@ -312,7 +336,7 @@
       <a href="https://www.tiktok.com/@charlssaibin" target="_blank" rel="noopener noreferrer">틱톡 @charlssaibin</a>
     </nav>
     <p class="credit">찰출판사 · 원작 찰싸이빈</p>
-    <p>《피프티 FIFTY》 미니 웹툰형 시범판 — 무료 맛보기 미리보기</p>
+    <p>《피프티 FIFTY》 미니 웹툰형 — 무료 공개 미리보기</p>
     <p>AI 영상과 음성을 활용한 창작 드라마입니다.</p>
     <p class="copy">© 찰싸이빈 · 찰출판사</p>
   </footer>
