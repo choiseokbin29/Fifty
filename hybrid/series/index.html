@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d191c">
+<meta name="author" content="찰싸이빈">
+<title>찰싸이빈 미니 웹툰 서재 — 피프티 · 돌아온 찰 장수 · 블랙 아웃</title>
+<meta name="description" content="찰싸이빈이 영상으로 연재하는 세 작품 — 《피프티 FIFTY》 1~3회, 《돌아온 찰 장수》 01화, 《블랙 아웃》 01회를 큰 글씨 말풍선 6컷의 미니 웹툰으로 다시 읽는 무료 맛보기 서재.">
+<meta property="og:title" content="찰싸이빈 미니 웹툰 서재">
+<meta property="og:description" content="피프티 · 돌아온 찰 장수 · 블랙 아웃 — 미니 웹툰형 6컷 무료 맛보기">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0b1719;
+    --bg2:#0f2024;
+    --panel:#122428;
+    --ink:#e9ede6;
+    --muted:#94a8a2;
+    --accent:#d9b878;
+    --accent-soft:#d9c8a2;
+    --teal:#8ed0c9;
+    --line:rgba(255,255,255,.1);
+    --sans:"Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    --serif:"Noto Serif CJK KR","Noto Serif KR",Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:#050b0c;color:var(--ink);font-family:var(--sans);line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
+  img{max-width:100%}
+  a{color:inherit}
+  .page{position:relative;max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;box-shadow:0 0 90px rgba(0,0,0,.7);overflow:hidden}
+
+  /* ── HEADER ── */
+  .top{position:relative;padding:30px 22px 26px;background:
+    radial-gradient(120% 80% at 80% 0%,rgba(217,184,120,.16),rgba(217,184,120,0) 60%),
+    linear-gradient(180deg,#102327 0%,#0b1719 100%);border-bottom:1px solid var(--line);overflow:hidden}
+  .top::before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border:1px solid rgba(217,184,120,.22);border-radius:50%}
+  .top::after{content:"";position:absolute;right:-20px;top:40px;width:120px;height:120px;border:1px solid rgba(142,208,201,.18);border-radius:50%}
+  .top-kicker{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:11px;letter-spacing:.2em;color:var(--accent-soft);text-transform:uppercase;margin-bottom:34px}
+  .top-kicker .brand{font-family:var(--serif);font-size:13px;letter-spacing:.24em;color:#f0e3c4}
+  .top h1{position:relative;margin:0 0 10px;font-family:var(--serif);font-size:31px;line-height:1.3;font-weight:800;color:#fff;letter-spacing:-.01em}
+  .top h1 .gold{color:var(--accent)}
+  .top-lead{position:relative;margin:0;font-size:14px;line-height:1.75;color:#c8d6d0}
+  .top-badges{position:relative;display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .badge{display:inline-block;padding:4px 11px;border:1px solid rgba(217,184,120,.4);border-radius:999px;background:rgba(6,15,17,.45);font-size:11.5px;letter-spacing:.03em;color:#eed9ac}
+  .badge.teal{border-color:rgba(142,208,201,.35);color:#bfe4df}
+
+  /* ── CARDS ── */
+  .list{padding:22px 16px 8px;display:flex;flex-direction:column;gap:22px}
+  .work{border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,#102327 0%,#0c1a1c 100%);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .work-cover{position:relative;display:block;text-decoration:none;overflow:hidden}
+  .work-cover img{display:block;width:100%;height:330px;object-fit:cover;object-position:50% 28%;transition:transform .6s ease}
+  .work-cover:hover img,.work-cover:focus-visible img{transform:scale(1.03)}
+  .work-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,12,14,.30) 0%,rgba(5,12,14,.05) 35%,rgba(8,19,21,.72) 72%,#0c1a1c 100%);pointer-events:none}
+  .work-tag{position:absolute;top:14px;left:14px;z-index:1;display:inline-block;padding:4px 11px;border:1px solid rgba(217,184,120,.45);border-radius:999px;background:rgba(6,15,17,.62);font-size:11px;letter-spacing:.12em;color:#eed9ac;font-weight:700}
+  .work-tag.onbi{border-color:rgba(142,208,201,.45);color:#bfe4df}
+  .work-ep{position:absolute;top:14px;right:14px;z-index:1;font-size:11px;letter-spacing:.12em;color:#d7e2dd;background:rgba(6,15,17,.55);padding:4px 9px;border-radius:999px}
+  .work-title{position:absolute;left:18px;right:18px;bottom:14px;z-index:1}
+  .work-title .wt-title{display:block;font-family:var(--serif);font-size:25px;line-height:1.3;font-weight:800;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+  .work-title .wt-sub{display:block;margin-top:6px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--accent)}
+  .work-body{padding:14px 18px 18px}
+  .work-desc{margin:0 0 14px;font-size:13.5px;line-height:1.72;color:#c3d2cc}
+  .work-btns{display:flex;flex-direction:column;gap:8px}
+  .btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:13px;font-size:15.5px;font-weight:800;text-decoration:none;padding:0 12px;text-align:center}
+  .btn.primary{background:linear-gradient(180deg,#e0c184,#c9a565);color:#17211f;box-shadow:0 10px 24px rgba(217,184,120,.2)}
+  .btn.ghost{border:1px solid var(--line);color:var(--ink);background:rgba(18,36,40,.6);font-size:14px;font-weight:700;min-height:46px}
+  .work-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:11.5px;color:#7f938d}
+  .work-meta a{color:#c8b283;text-decoration:none;border-bottom:1px solid rgba(215,182,125,.35)}
+  .note{margin:6px 16px 0;padding:14px 16px;border:1px solid rgba(142,208,201,.25);border-radius:14px;background:rgba(10,24,26,.55);font-size:12px;line-height:1.75;color:#a9c2bc}
+  .note strong{color:#d7e2dd;font-weight:700}
+
+  /* ── FOOTER ── */
+  .legal-footer{margin-top:26px;padding:26px 20px 40px;border-top:1px solid var(--line);background:#081214;text-align:center;font-size:12px;line-height:1.85;color:#7e918c}
+  .foot-links{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px;font-size:12px}
+  .foot-links a{color:#c8b283;text-decoration:none;border-bottom:1px solid rgba(215,182,125,.35)}
+  .legal-footer p{margin:0}
+  .legal-footer .credit{margin:0 0 4px;font-size:13px;font-weight:700;color:#cbd7d2;letter-spacing:.02em}
+  .legal-footer .copy{margin-top:10px;color:#687b76}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="top" aria-label="찰싸이빈 미니 웹툰 서재">
+    <div class="top-kicker"><span class="brand">찰싸이빈</span><span>미니 웹툰 서재</span></div>
+    <h1>영상으로 연재하는 작품을,<br><span class="gold">6컷 말풍선</span>으로 다시 읽는다</h1>
+    <p class="top-lead">《피프티 FIFTY》, 《돌아온 찰 장수》, 《블랙 아웃》 — 각 회차의 핵심 장면 6컷을 큰 글씨 말풍선과 함께 한 손으로 넘기는 미니 웹툰형 무료 맛보기입니다.</p>
+    <div class="top-badges">
+      <span class="badge">미니 웹툰형 · 6컷</span>
+      <span class="badge">무료 맛보기</span>
+      <span class="badge teal">원작 찰싸이빈 · 찰출판사</span>
+    </div>
+  </header>
+
+  <main class="list" aria-label="작품 목록">
+
+    <!-- 1. 피프티 -->
+    <article class="work" aria-labelledby="w1-title">
+      <a class="work-cover" href="../" aria-label="피프티 01회 미니 웹툰 보기">
+        <img src="covers/pifty.jpg" width="480" height="600" alt="빗속에서 피프티 문 너머로 손을 뻗는 마이선" loading="eager">
+        <span class="work-tag">피프티 FIFTY</span>
+        <span class="work-ep">01~03회 무료</span>
+        <span class="work-title">
+          <span class="wt-title" id="w1-title">〈엄마, 나 보여?〉</span>
+          <span class="wt-sub">피프티 01회 · 〈추락〉</span>
+        </span>
+      </a>
+      <div class="work-body">
+        <p class="work-desc">비에 잠긴 지리산 절벽. 피프티 밖에서 마이선의 손을 붙들고 있는 건 온비였다. “나 보여?” — 영상 1회 〈추락〉의 핵심 6컷.</p>
+        <div class="work-btns">
+          <a class="btn primary" href="../">피프티 01회 미니 웹툰 보기</a>
+          <a class="btn ghost" href="../../">피프티 1~3회 웹북 읽기 (무료)</a>
+        </div>
+        <div class="work-meta"><span>원작 《피프티 FIFTY》 · 찰싸이빈</span><a href="https://youtu.be/JMMpFMEf6qo" target="_blank" rel="noopener noreferrer">유튜브 1회 ↗</a></div>
+      </div>
+    </article>
+
+    <!-- 2. 돌아온 찰 장수 -->
+    <article class="work" aria-labelledby="w2-title">
+      <a class="work-cover" href="chaljangsu/" aria-label="돌아온 찰 장수 01화 미니 웹툰 보기">
+        <img src="covers/chaljangsu.jpg" width="480" height="600" alt="걸윙 도어가 열린 순백의 리무진 피프티와 찰상희, 그 앞에 선 찰장수" loading="lazy">
+        <span class="work-tag">돌아온 찰 장수</span>
+        <span class="work-ep">01화</span>
+        <span class="work-title">
+          <span class="wt-title" id="w2-title">〈장수야, 성층권 링크스 갈래?〉</span>
+          <span class="wt-sub">돌아온 찰 장수 01화 · 〈하층 개발자의 빚내서 띄운 드라이버〉</span>
+        </span>
+      </a>
+      <div class="work-body">
+        <p class="work-desc">하층 구장에선 공이 42미터를 뒤로 날아간다. 그런데 성층권 링크스의 초대는, 아무 조건 없이 무료였다. 영상 1화의 핵심 6컷.</p>
+        <div class="work-btns">
+          <a class="btn primary" href="chaljangsu/">돌아온 찰 장수 01화 미니 웹툰 보기</a>
+          <a class="btn ghost" href="https://youtu.be/Ekg0AdV8J4s" target="_blank" rel="noopener noreferrer">▶ 유튜브 1화 본편 보기 (5분 02초)</a>
+        </div>
+        <div class="work-meta"><span>원작 《돌아온 찰 장수》 · 전 10화</span><a href="https://www.youtube.com/watch?v=v1ZyC2Ceh7o" target="_blank" rel="noopener noreferrer">예고편 40초 ↗</a></div>
+      </div>
+    </article>
+
+    <!-- 3. 블랙 아웃 -->
+    <article class="work" aria-labelledby="w3-title">
+      <a class="work-cover" href="blackout/" aria-label="블랙 아웃 01회 미니 웹툰 보기">
+        <img src="covers/blackout.jpg" width="480" height="600" alt="어두운 부엌에서 초록 표시등이 켜진 온비 단말을 바라보는 마이선" loading="lazy">
+        <span class="work-tag onbi">블랙 아웃 BLACK OUT</span>
+        <span class="work-ep">01회</span>
+        <span class="work-title">
+          <span class="wt-title" id="w3-title">〈온비야, 냉장고가 왜 이래?〉</span>
+          <span class="wt-sub">블랙 아웃 01회 · 〈냉장고가 꺼졌다〉</span>
+        </span>
+      </a>
+      <div class="work-body">
+        <p class="work-desc">“전력 공급 상태 정상입니다.” 그런데 이 집만 낮이 아니다. 화면의 ‘정상’과 선을 뽑은 계량기의 진짜 값을 맞세우는 영상 1회의 핵심 6컷.</p>
+        <div class="work-btns">
+          <a class="btn primary" href="blackout/">블랙 아웃 01회 미니 웹툰 보기</a>
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=MW4IcGyFv8A" target="_blank" rel="noopener noreferrer">▶ 유튜브 예고편 보기 (40초)</a>
+        </div>
+        <div class="work-meta"><span>《블랙 아웃》 · 전 28부작</span><span>1회 본편 · 유튜브 공개 전</span></div>
+      </div>
+    </article>
+
+    <p class="note"><strong>안내</strong> — 세 작품 모두 원작·영상은 <strong>찰싸이빈</strong>이 쓰고 만들었습니다. 영상 본편은 유튜브 <strong>@fifty-char</strong>에서 보실 수 있습니다. 《블랙 아웃》 제1회 본편은 아직 유튜브에 올라가지 않았고, 지금은 40초 예고편만 공개되어 있습니다.</p>
+
+  </main>
+
+  <footer class="legal-footer" aria-label="제작 정보">
+    <nav class="foot-links" aria-label="찰싸이빈 공식 링크">
+      <a href="https://www.youtube.com/@fifty-char" target="_blank" rel="noopener noreferrer">유튜브 @fifty-char</a>
+      <a href="https://www.tiktok.com/@charlssaibin" target="_blank" rel="noopener noreferrer">틱톡 @charlssaibin</a>
+      <a href="../../">피프티 웹북</a>
+    </nav>
+    <p class="credit">찰출판사 · 원작 찰싸이빈</p>
+    <p>찰싸이빈 미니 웹툰 서재 — 무료 맛보기 미리보기</p>
+    <p>AI 영상과 음성을 활용한 창작 드라마입니다.</p>
+    <p class="copy">© 찰싸이빈 · 찰출판사</p>
+  </footer>
+</div>
+</body>
+</html>
