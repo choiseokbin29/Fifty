@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d191c">
+<link rel="canonical" href="https://fifty-liard.vercel.app/hybrid/jp/">
+<meta property="og:url" content="https://fifty-liard.vercel.app/hybrid/jp/">
+<meta name="author" content="シャルサイビン">
+<title>フィフティ FIFTY JAPAN ミニウェブトゥーン書架 — 第1話〜第3話</title>
+<meta name="description" content="『フィフティ FIFTY JAPAN』第1話〜第3話を、大きな文字の吹き出し6カットで読む無料のミニウェブトゥーン。なぜ、生まれただけでスタートラインが違うのか？">
+<meta property="og:title" content="フィフティ FIFTY JAPAN ミニウェブトゥーン書架">
+<meta property="og:description" content="第1話〜第3話 無料公開 — 原作 シャルサイビン · YouTube @fifty-char-jp">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0b1719;
+    --bg2:#0f2024;
+    --panel:#122428;
+    --ink:#e9ede6;
+    --muted:#94a8a2;
+    --accent:#d9b878;
+    --accent-soft:#d9c8a2;
+    --teal:#8ed0c9;
+    --line:rgba(255,255,255,.1);
+    --sans:"Noto Sans CJK JP","Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,system-ui,-apple-system,sans-serif;
+    --serif:"Noto Serif CJK JP","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:#050b0c;color:var(--ink);font-family:var(--sans);line-height:1.7;line-break:strict;overflow-wrap:break-word}
+  img{max-width:100%}
+  a{color:inherit}
+  .page{position:relative;max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;box-shadow:0 0 90px rgba(0,0,0,.7);overflow:hidden}
+
+  /* ── HEADER ── */
+  .top{position:relative;padding:30px 22px 26px;background:
+    radial-gradient(120% 80% at 80% 0%,rgba(217,184,120,.16),rgba(217,184,120,0) 60%),
+    linear-gradient(180deg,#102327 0%,#0b1719 100%);border-bottom:1px solid var(--line);overflow:hidden}
+  .top::before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border:1px solid rgba(217,184,120,.22);border-radius:50%}
+  .top::after{content:"";position:absolute;right:-20px;top:40px;width:120px;height:120px;border:1px solid rgba(142,208,201,.18);border-radius:50%}
+  .top-kicker{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11px;letter-spacing:.2em;color:var(--accent-soft);text-transform:uppercase;margin-bottom:30px}
+  .top-kicker .brand{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:#f0e3c4}
+  .lang-switch{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:0 12px;border:1px solid rgba(238,217,172,.45);border-radius:999px;background:rgba(6,15,17,.5);font-size:12px;font-weight:700;letter-spacing:.04em;color:#eed9ac;text-decoration:none;white-space:nowrap}
+  .sig-open{position:relative;margin:0 0 16px;font-family:var(--serif);font-size:16px;font-weight:700;line-height:1.65;color:#f2dfb4}
+  .top h1{position:relative;margin:0 0 10px;font-family:var(--serif);font-size:30px;line-height:1.32;font-weight:800;color:#fff;letter-spacing:.01em}
+  .top h1 .gold{color:var(--accent)}
+  .top h1 .en{display:block;margin-bottom:4px;font-size:12px;letter-spacing:.24em;color:var(--accent-soft);font-weight:700}
+  .top-lead{position:relative;margin:0;font-size:13.5px;line-height:1.8;color:#c8d6d0}
+  .top-badges{position:relative;display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .badge{display:inline-block;padding:4px 11px;border:1px solid rgba(217,184,120,.4);border-radius:999px;background:rgba(6,15,17,.45);font-size:11.5px;letter-spacing:.03em;color:#eed9ac}
+  .badge.teal{border-color:rgba(142,208,201,.35);color:#bfe4df}
+
+  /* ── CARDS ── */
+  .list{padding:22px 16px 8px;display:flex;flex-direction:column;gap:22px}
+  .work{border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,#102327 0%,#0c1a1c 100%);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .work-cover{position:relative;display:block;text-decoration:none;overflow:hidden}
+  .work-cover img{display:block;width:100%;height:260px;object-fit:cover;object-position:50% 30%;transition:transform .6s ease}
+  .work-cover:hover img,.work-cover:focus-visible img{transform:scale(1.03)}
+  .work-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,12,14,.30) 0%,rgba(5,12,14,.05) 35%,rgba(8,19,21,.72) 72%,#0c1a1c 100%);pointer-events:none}
+  .work-tag{position:absolute;top:14px;left:14px;z-index:1;display:inline-block;padding:4px 11px;border:1px solid rgba(217,184,120,.45);border-radius:999px;background:rgba(6,15,17,.62);font-size:11px;letter-spacing:.12em;color:#eed9ac;font-weight:700}
+  .work-tag.teal{border-color:rgba(142,208,201,.45);color:#bfe4df}
+  .work-ep{position:absolute;top:14px;right:14px;z-index:1;font-size:11px;letter-spacing:.12em;color:#d7e2dd;background:rgba(6,15,17,.55);padding:4px 9px;border-radius:999px}
+  .work-title{position:absolute;left:18px;right:18px;bottom:14px;z-index:1}
+  .work-title .wt-title{display:block;font-family:var(--serif);font-size:23px;line-height:1.35;font-weight:800;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+  .work-title .wt-sub{display:block;margin-top:6px;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--accent)}
+  .work-body{padding:14px 18px 18px}
+  .work-desc{margin:0 0 14px;font-size:13.5px;line-height:1.8;color:#c3d2cc}
+  .work-btns{display:flex;flex-direction:column;gap:8px}
+  .btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:13px;font-size:15.5px;font-weight:800;text-decoration:none;padding:0 12px;text-align:center}
+  .btn.primary{background:linear-gradient(180deg,#e0c184,#c9a565);color:#17211f;box-shadow:0 10px 24px rgba(217,184,120,.2)}
+  .btn.ghost{border:1px solid var(--line);color:var(--ink);background:rgba(18,36,40,.6);font-size:14px;font-weight:700;min-height:46px}
+  .work-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:11.5px;color:#7f938d}
+  .work-meta a{color:#c8b283;text-decoration:none;border-bottom:1px solid rgba(215,182,125,.35)}
+
+  /* ── YOUTUBE & NOTE ── */
+  .yt-card{margin:8px 16px 0;padding:20px 18px 18px;border:1px solid rgba(217,184,120,.4);border-radius:18px;background:linear-gradient(160deg,rgba(217,184,120,.1),rgba(217,184,120,0) 70%);text-align:center}
+  .yt-card .chip{display:inline-block;padding:4px 11px;border:1px solid rgba(217,184,120,.4);border-radius:999px;font-size:11px;letter-spacing:.14em;color:var(--accent)}
+  .yt-card h2{margin:10px 0 6px;font-family:var(--serif);font-size:20px;font-weight:700;color:#f4eddc}
+  .yt-card p{margin:0 0 12px;font-size:12.5px;line-height:1.75;color:var(--muted)}
+  .note{margin:14px 16px 0;padding:14px 16px;border:1px solid rgba(142,208,201,.25);border-radius:14px;background:rgba(10,24,26,.55);font-size:12px;line-height:1.8;color:#a9c2bc}
+  .note strong{color:#d7e2dd;font-weight:700}
+  .signature-close{margin:22px 16px 0;padding:20px 16px;border-top:1px solid rgba(217,184,120,.35);border-bottom:1px solid rgba(217,184,120,.35);font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.7;color:#f2dfb4;text-align:center;background:linear-gradient(180deg,rgba(217,184,120,.08),rgba(217,184,120,0))}
+  .signature-close p{margin:0}
+  .signature-close .sig-label{display:block;margin-bottom:6px;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.22em;color:var(--accent);text-transform:uppercase}
+
+  /* ── FOOTER ── */
+  .legal-footer{margin-top:26px;padding:26px 20px 40px;border-top:1px solid var(--line);background:#081214;text-align:center;font-size:12px;line-height:1.85;color:#7e918c}
+  .foot-links{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px;font-size:12px}
+  .foot-links a{color:#c8b283;text-decoration:none;border-bottom:1px solid rgba(215,182,125,.35)}
+  .legal-footer p{margin:0}
+  .legal-footer .credit{margin:0 0 4px;font-size:13px;font-weight:700;color:#cbd7d2;letter-spacing:.02em}
+  .legal-footer .copy{margin-top:10px;color:#687b76}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="top" aria-label="フィフティ FIFTY JAPAN ミニウェブトゥーン書架">
+    <div class="top-kicker">
+      <span class="brand">フィフティ FIFTY JAPAN</span>
+      <a class="lang-switch" href="../series/" title="韓国語版の書架へ">한국어</a>
+    </div>
+    <p class="sig-open">なぜ、生まれただけでスタートラインが違うのか？</p>
+    <h1>
+      <span class="en">MINI WEBTOON · 第1話〜第3話</span>
+      <span class="gold">フィフティ FIFTY JAPAN</span><br>ミニウェブトゥーン書架
+    </h1>
+    <p class="top-lead">言えなかった一言の代わりに、一人の男が世界を一つ建てた。空を飛ぶ銀灰色の機体、コンクリートの上に根を下ろす木、そして百二十歳まで生きる時間——すべてが、その一言の返事としてつながっている。</p>
+    <div class="top-badges">
+      <span class="badge">ミニウェブトゥーン · 6カット</span>
+      <span class="badge">第1話〜第3話 無料公開</span>
+      <span class="badge teal">原作 シャルサイビン · チャル出版社</span>
+    </div>
+  </header>
+
+  <main class="list" aria-label="話数一覧">
+
+    <!-- 第1話 -->
+    <article class="work" aria-labelledby="w1-title">
+      <a class="work-cover" href="ep01/" aria-label="第1話 ミニウェブトゥーンを読む">
+        <img src="/hybrid/panels/panel_02.jpg" width="780" height="975" alt="雨の中でフィフティの扉越しに手を伸ばすマイソン" loading="eager">
+        <span class="work-tag">フィフティ FIFTY JAPAN</span>
+        <span class="work-ep">第1話</span>
+        <span class="work-title">
+          <span class="wt-title" id="w1-title">〈お母さん、私が見える？〉</span>
+          <span class="wt-sub">第1話 · 映像〈落下〉</span>
+        </span>
+      </a>
+      <div class="work-body">
+        <p class="work-desc">雨に沈む崖。フィフティの外で、マイソンの手を支えていたのはオンビだった。「ここよ。お母さん、ここにいるよ」「私が見える？」——映像 第1話〈落下〉の核心6カット。</p>
+        <div class="work-btns">
+          <a class="btn primary" href="ep01/">第1話 ミニウェブトゥーンを読む</a>
+        </div>
+        <div class="work-meta"><span>原作『フィフティ FIFTY』 · シャルサイビン</span><a href="https://www.youtube.com/@fifty-char-jp" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+      </div>
+    </article>
+
+    <!-- 第2話 -->
+    <article class="work" aria-labelledby="w2-title">
+      <a class="work-cover" href="ep02/" aria-label="第2話 ミニウェブトゥーンを読む">
+        <img src="/hybrid/ep02/panels/hero.jpg" width="780" height="826" alt="夕暮れの水辺で魚をくわえたコウノトリ" loading="lazy">
+        <span class="work-tag teal">フィフティ FIFTY JAPAN</span>
+        <span class="work-ep">第2話</span>
+        <span class="work-title">
+          <span class="wt-title" id="w2-title">〈おじいちゃん、これ何？〉</span>
+          <span class="wt-sub">第2話 · 映像〈コウノトリはなぜ魚を助けたのか〉</span>
+        </span>
+      </a>
+      <div class="work-body">
+        <p class="work-desc">水辺のコウノトリ。団地のベランダを行き交う籠。そして手のひらに載ったコングルの実——弱肉強食への最初の問いかけ。映像 第2話の核心6カット。</p>
+        <div class="work-btns">
+          <a class="btn primary" href="ep02/">第2話 ミニウェブトゥーンを読む</a>
+        </div>
+        <div class="work-meta"><span>コウノトリ・コングルの実</span><a href="https://www.youtube.com/@fifty-char-jp" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+      </div>
+    </article>
+
+    <!-- 第3話 -->
+    <article class="work" aria-labelledby="w3-title">
+      <a class="work-cover" href="ep03/" aria-label="第3話 ミニウェブトゥーンを読む">
+        <img src="/hybrid/ep03/panels/hero.jpg" width="780" height="826" alt="母ライオンの足の間から外をのぞく子ライオン" loading="lazy">
+        <span class="work-tag">フィフティ FIFTY JAPAN</span>
+        <span class="work-ep">第3話</span>
+        <span class="work-title">
+          <span class="wt-title" id="w3-title">〈おじいちゃん、あれに噛まれたらどうするの？〉</span>
+          <span class="wt-sub">第3話 · 映像〈他人の子という言葉〉</span>
+        </span>
+      </a>
+      <div class="work-body">
+        <p class="work-desc">子ライオンに獲物を譲った虎。弱肉強食のその先へ——「おばあちゃん、じゃあ虎は何を食べるの？」「他人の子」という言葉の重さ、そして約束の土曜日。映像 第3話の核心6カット。</p>
+        <div class="work-btns">
+          <a class="btn primary" href="ep03/">第3話 ミニウェブトゥーンを読む</a>
+        </div>
+        <div class="work-meta"><span>虎の譲り · 次の第4話へ</span><a href="https://www.youtube.com/@fifty-char-jp" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+      </div>
+    </article>
+
+    <!-- YouTube -->
+    <section class="yt-card" aria-labelledby="yt-title">
+      <span class="chip">OFFICIAL CHANNEL</span>
+      <h2 id="yt-title">フィフティ FIFTY JAPAN</h2>
+      <p>YouTube <strong>@fifty-char-jp</strong> で、映像とともにこの物語を続けてお届けします。</p>
+      <a class="btn primary" href="https://www.youtube.com/@fifty-char-jp" target="_blank" rel="noopener noreferrer">▶ YouTube @fifty-char-jp へ</a>
+    </section>
+
+    <p class="note"><strong>ご案内</strong> — 第1話〜第3話は無料公開のミニウェブトゥーンです。第4話以降は YouTube「フィフティ FIFTY JAPAN」<strong>@fifty-char-jp</strong> で順次お知らせします。原作・映像は <strong>シャルサイビン</strong>（チャル出版社）による創作です。</p>
+
+    <blockquote class="signature-close">
+      <span class="sig-label">SIGNATURE</span>
+      <p>悪役がいても、フィフティがあるから、みんな生きていける。</p>
+    </blockquote>
+
+  </main>
+
+  <footer class="legal-footer" aria-label="制作情報">
+    <nav class="foot-links" aria-label="フィフティ 公式リンク">
+      <a href="https://www.youtube.com/@fifty-char-jp" target="_blank" rel="noopener noreferrer">YouTube @fifty-char-jp</a>
+      <a href="../series/">한국어 版 書架</a>
+      <a href="../../">フィフティ ウェブブック</a>
+    </nav>
+    <p class="credit">チャル出版社 · 原作 シャルサイビン</p>
+    <p>『フィフティ FIFTY』 ミニウェブトゥーン — 無料公開プレビュー</p>
+    <p>映像と音声で綴る創作ドラマです。</p>
+    <p class="copy">© シャルサイビン · チャル出版社</p>
+  </footer>
+</div>
+</body>
+</html>
